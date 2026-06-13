@@ -1,0 +1,37 @@
+export const theme = {
+  colors: {
+    background: '#f4f7fb',
+    backgroundAccent: '#dbeafe',
+    surface: '#ffffff',
+    surfaceSoft: 'rgba(255, 255, 255, 0.78)',
+    border: 'rgba(15, 23, 42, 0.08)',
+    borderStrong: 'rgba(15, 118, 110, 0.24)',
+    text: '#0f172a',
+    muted: '#64748b',
+    placeholder: '#94a3b8',
+    primary: '#0f766e',
+    primarySoft: 'rgba(15, 118, 110, 0.10)',
+    primaryStrong: '#115e59',
+    successSoft: 'rgba(22, 163, 74, 0.10)',
+    successText: '#15803d',
+    dangerSoft: 'rgba(220, 38, 38, 0.10)',
+    dangerText: '#b91c1c',
+    shadow: '#0f172a',
+  },
+  shadows: {
+    card: {
+      shadowColor: '#0f172a',
+      shadowOffset: { width: 0, height: 14 },
+      shadowOpacity: 0.08,
+      shadowRadius: 24,
+      elevation: 5,
+    },
+    soft: {
+      shadowColor: '#0f172a',
+      shadowOffset: { width: 0, height: 10 },
+      shadowOpacity: 0.05,
+      shadowRadius: 18,
+      elevation: 3,
+    },
+  },
+};

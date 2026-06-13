@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "App SQLite Notificaciones",
+    "slug": "app-sqlite-notificaciones",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.cristian.appsqlitenotificaciones",
+      "permissions": [
+        "POST_NOTIFICATIONS"
+      ]
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-notifications"
+    ]
+  }
+}
